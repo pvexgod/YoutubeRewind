@@ -1,0 +1,12 @@
+ARCHS = arm64
+TARGET = iphone:clang:latest:16.0
+INSTALL_TARGET_PROCESSES = YouTube
+
+include $(THEOS)/makefiles/common.mk
+
+TWEAK_NAME = YouTubeRewind
+YouTubeRewind_FILES = Tweak.xm
+YouTubeRewind_CFLAGS = -fobjc-arc
+YouTubeRewind_FRAMEWORKS = UIKit
+
+include $(THEOS_MAKE_PATH)/tweak.mk
